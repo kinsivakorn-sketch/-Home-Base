@@ -1,7 +1,61 @@
 {
- "date": "2026-12-26",
- "updatedAt": "2026-12-26T02:57:14.190Z",
+ "date": "2026-12-27",
+ "updatedAt": "2026-12-27T02:32:17.255Z",
  "market": [
+  {
+   "source": "LINE TODAY",
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HZDUwWlN1NXE5TVIxbXJxOXBISUZrOTEySFp3Zms1aHc0WTN3T3RESUQ3RUNvZzNDZ2VfX3cxaWhTY0NTdk9hOUVpckxoRTNOeDVpamZzSzh5VGZXbndXTHREUHlNeWs2by1naEtuY2hLQQ?oc=5",
+   "th": {
+    "title": "ลุ้นหุ้นไทยสัปดาห์หน้าแตะแนวต้าน 1,500 จุด จับตา! Window Dressing-Fund Flow",
+    "summary": ""
+   }
+  },
+  {
+   "source": "LINE TODAY",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zbWFNWGtMcExxXzJVdEx6ZTNsSWd6WlpYeDRoSFZLbXB6QXFFOGxtSjMzQkFfeUhLaDlvMmpZaVlyd2NpMnlOSUc1Zk9lVFpYT2pxc1Rn?oc=5",
+   "th": {
+    "title": "KSS เปิดโผ 7 หุ้นเด่นปี 70 วางเป้าดัชนีแตะ 1,680 จุด ชู AOT–KTB ท็อปพิก | ข่าวหุ้นธุรกิจ",
+    "summary": ""
+   }
+  },
+  {
+   "source": "มิติหุ้น",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01M0M3NnJ4SDBGX2JQY2xsUkpGWV8xQ1ZwZDd3VG9jbDlqYmZFdmlLNkQycEx4TkdYTkFXNUUxUTNUQ1NnMkdUUjNyekdsbFR0Q3FvYnJ3?oc=5",
+   "th": {
+    "title": "3 โบรกส่องธีมลงทุนหุ้นไทย สัปดาห์หน้า TISA เข้าครม. - มิติหุ้น | ชี้ชัดทุกการลงทุน",
+    "summary": ""
+   }
+  },
+  {
+   "source": "Hoonsmart",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PNDRjZXVnWS1vUEVmVnlqb1gtVEVEYlRGQ3haZ3dBd2dTTERMeFVkWUpYQnpaaFM3eTZpQ2diLWxnNVRFWkM3TVp6b2NUUQ?oc=5",
+   "th": {
+    "title": "บล.กสิกรไทยลุ้น Window Dressing ช่วงสิ้นปี หนุน SET สัปดาห์หน้า 1,500 จุด",
+    "summary": ""
+   }
+  },
+  {
+   "source": "The Bangkok Insight",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1STnVjSGtvZkhIVFhwOHVMaUhnWHphcmMwTlpEN1JmVmhkVjIycW4xT01DWUVKS2ZzWVkxT0JfRDFJQzBKYVFMbmR2RTZRTDVnLWJZTW9qX3hTSG5kS19wVGhXcHZfaWVLNjVrM2hLdVVuUW5Jcmc?oc=5",
+   "th": {
+    "title": "ส่อง 10 หุ้นไทยใน SET100 สร้างผลตอบแทนสูงสุดปี 2569",
+    "summary": ""
+   }
+  },
+  {
+   "source": "kasikornbank.com",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR1JEU0FadE54b2ZxVHdwMHRXNkcxaFlHbFVfcTJLTzBEYk5HWG16eDkxb1FUeElWTXRETjlCN0daMzZnanFKUHdXRE4tWk5MOG9DekUyODZ5QlQweTJ6ZGxCNktaeWkyWjRVSHF3WDU3anNoVEdzS2d2bk1oTEhNSTBTRzNYaDAz?oc=5",
+   "th": {
+    "title": "CIO DAILY INSIGHTS สรุปข่าวและคำแนะนำการลงทุน ประจำวัน",
+    "summary": ""
+   }
+  },
   {
    "source": "Thunhoon",
    "date": "2026-12-26",
@@ -12,65 +66,11 @@
    }
   },
   {
-   "source": "LINE TODAY",
+   "source": "สยามรัฐ",
    "date": "2026-12-26",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93THFMY0VxcG0xcm55ZUpuN3JOSUFsaU9sLTBTemcwODgxbkhJRlNJVEU0ZW8ydklBNWN0WklidjNyT1NXNTdVYUlreDRlUHRkcUZjVVZB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZOXg1dmstb2VPcHdKT2l5WTJJVWRBM2VxeFYzQWV1S0F3cGdJLU12NHdMYjFLcUZqdHp5LWtLbVZJQlVfeFdDOUt5SWktZw?oc=5",
    "th": {
-    "title": "UOBKH วางเป้า SET ปี 70 แตะ 1,764 จุด รับฟันด์โฟลว์ไหลเข้า 8 หุ้นเด่น | ข่าวหุ้นธุรกิจ",
-    "summary": ""
-   }
-  },
-  {
-   "source": "LINE TODAY",
-   "date": "2026-12-26",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aT2VYSFJuQlJhdlg3VmVoREhjTHp3RGZDeHlfQ05IM3RSN1lFc3pHbzRqVm9aY3BtXzNyYXNvODJkZnNRb1JvcjVnWG9zc1VzYWNqTkhR?oc=5",
-   "th": {
-    "title": "“ฟินโนมีนา” มอง SET ปี 70 มีลุ้นทะลุ 1,600 จุด แนะเก็บหุ้นปันผลสูง | ข่าวหุ้นธุรกิจ",
-    "summary": ""
-   }
-  },
-  {
-   "source": "Head Topics",
-   "date": "2026-12-26",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZbGl2ZG9MZHZETWIxUmZQdkZDWTBTOFBuX3FxREFtUE5GVmVoOGhyRk45dmc4VmxOZ0JXblJjTWQ1OW5rY3hUdlhtUmpROS1LZERzNVFicXVfY2JvMEZBcmZXU2tYcHdDa0dwVGhB?oc=5",
-   "th": {
-    "title": "สหรัฐฯ-จีนขยายพักรบการค้า 6 เดือนหนุน SET แกว่งกรอบ 1,450-1,475 จุด",
-    "summary": ""
-   }
-  },
-  {
-   "source": "The Bangkok Insight",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaT3BSbkhNajJXc293VVRuYzVUQkhRejB1VFZjRUZYdHhtNERrd0J4SnFyREVDOTI0RzVsNERFQTFpejhuOFZQajlFM05LNWhKRVlMWlNMcDJYMzYwXzRyRHA2M0dSNV90VzRraV9PTlpvZ19YRXc?oc=5",
-   "th": {
-    "title": "ตลาดหุ้นสหรัฐ ปิดทำการวันนี้ 25 ธ.ค. เนื่องในวันคริสต์มาส",
-    "summary": ""
-   }
-  },
-  {
-   "source": "Head Topics",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ySDAxWUVrYm5hOXlHd2xvUnU1OTZSdmQ0V1pmRjcxVnhoRkRCQ2E2bzBMNVB2WUhjaXEwLUROWDlyQlBLRFYzTUl5SFNZYW9ySVZqNXd3Ui1mTWNOTUFPVzVobGZDMVhCdENBVTJ3?oc=5",
-   "th": {
-    "title": "ตลาดหุ้นไทยปิดบวก 3.32 จุด DELTA นำตลาดพุ่ง 3.54%",
-    "summary": ""
-   }
-  },
-  {
-   "source": "thansettakij",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRcnhPY2dNVnh5ajdTNjlhRnRhRmZNQVNKbXFVdmdXVGNva2dzMnVEZXdIZS01OXFsQTJJMjFlU1d1YTl5LWRjQXZpalZNZGU5ZGV6eEludDViZ2F3VkY0dHFtaXBzQQ?oc=5",
-   "th": {
-    "title": "หุ้นไทยปิดบวก 3.32 จุด ต่างชาติขาย 1,654 ล้าน DELTA พุ่ง 3.54%",
-    "summary": ""
-   }
-  },
-  {
-   "source": "bangkokbiznews",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wSEp4NU1EVnhsRndiMHNic1RVOWU0MldpLWhCYXMwSi1KSmpQZFlPd0trN0Vtdm1ZYlo3VTEwS3lLZ0xaLUpreWZlSHVybXRtMVlGUFg3NHYzTkhfbnhYRFdTLVM?oc=5",
-   "th": {
-    "title": "MONEY AND STOCK MARKET REVIEW วันที่ 21-25 ธันวาคม 2569",
+    "title": "อัปเดตดัชนีเศรษฐกิจสำคัญ ราคาน้ำมัน WTI จับตาตะวันออกกลาง-อุปทานโลก ตลาดหุ้นสหรัฐปิดคริสต์มาส อัปเดตราคาน้ำมันวันนี้ 26/12/69",
     "summary": ""
    }
   }
@@ -80,29 +80,20 @@
    "sym": "ADVANC",
    "items": [
     {
+     "source": "LINE TODAY",
+     "date": "2026-12-26",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEX2lzRVZWSmQxRTZ5Qk45VmFqRGRqN2p5VVVFRFFmejJZMzVmVTNEZDh2Z1hndllZakM5YTZDcVhhcmI1Q2doU1d0aElic1F0NDV0NlBkeUNrRl81Rl84cjFwZkg?oc=5",
+     "th": {
+      "title": "โพสต์ทั้งหมด | เปิดเกมหุ้นสื่อสารปี 70 เข้าสู่ยุคโกยเงินสด-ปันผลสูง โบรกชู TRUE-ADVANC",
+      "summary": ""
+     }
+    },
+    {
      "source": "ข่าวหุ้นธุรกิจออนไลน์",
      "date": "2026-12-26",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBTUxPNUdPQlpsQk5VUTRxSnZnRWZkWUxCRWtnT0hrQm56R3RVOEQ5ZnFoZzFJZmdUSWdsSGVOUGRHNzV2b1VXZlEwcw?oc=5",
      "th": {
       "title": "เปิดเกมหุ้นสื่อสารปี 70 เข้าสู่ยุคโกยเงินสด-ปันผลสูง โบรกชู TRUE-ADVANC",
-      "summary": ""
-     }
-    },
-    {
-     "source": "WEALTHY THAI",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QaTQ1YXdwWFJVX1BTNDIydWZGOGpjZE90ZkMzVTFXYlFZZFkzQTdGcWJKVkc1VG9YdTFwTy1PektsRWJxT3FtWXRfTjhKaXotV0dDcXhGbW5kSVVfcGZsZHVERElvTm9PTlE?oc=5",
-     "th": {
-      "title": "ADVANC กำไร Q4/69 ทะยานต่อ จับตาปันผลอีก 8.86 บาท โบรกฯ คาดยีลด์ปี 70 แตะ 5.6%",
-      "summary": ""
-     }
-    },
-    {
-     "source": "ข่าวหุ้นธุรกิจออนไลน์",
-     "date": "2026-12-23",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BOVo0X1ROYkliWFRSbGhpNV9Od0NhZHh4cVRfbGV5T2NUSjlVTVcyY2owYzl6bFZta0RtYkM4NVJWeWFBX2Jtd2pTdWwtXzQ?oc=5",
-     "th": {
-      "title": "สรุปกระดานรายใหญ่เช้านี้ ADVANC มูลค่าสูงสุด 39.17 ล้านบาท",
       "summary": ""
      }
     }
@@ -160,15 +151,6 @@
       "title": "สรุป Opp day: AWC ลั่นครึ่งปีหลังโตต่อเนื่อง รับนักท่องเที่ยวพุ่ง คงงบลงทุน 5 ปี 1.26 แสนลบ.",
       "summary": ""
      }
-    },
-    {
-     "source": "ข่าวหุ้นธุรกิจออนไลน์",
-     "date": "2026-12-23",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VakZRcFF3LXlnR0l5UmpocjNQc3dreHp4RXBPbjVYeXE5dnhXeVZpUnZybWFfakpuTHQtVlJyemozOTdOelAtV2VwQQ?oc=5",
-     "th": {
-      "title": "AWC ตั้งกองทรัสต์ AWR หลัง ก.ล.ต. นับหนึ่งไฟลิ่ง ลงทุน 5 โครงการ ชูผลตอบแทน 15.06%",
-      "summary": ""
-     }
     }
    ]
   },
@@ -185,20 +167,20 @@
      }
     },
     {
+     "source": "efin.finance",
+     "date": "2026-12-25",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95Y0JrNGI1WGdVM29Sem9keXZjRDlzWk5KTVUzT3RVUW9fMmRMTm04OEVzN2R6NGhaR0hSdmdfSDBxa1V2bGdJRjhPUE9KWW44NnZYS3NpMk5jR3dhRFhaRVlB?oc=5",
+     "th": {
+      "title": "BBL มองเศรษฐกิจปีหน้าโตต่อ ลุ้นจีดีพีโต 2.5–3% แนะธุรกิจเร่งปรับตัว รับมือความผันผวน-ภัยไซเบอร์",
+      "summary": ""
+     }
+    },
+    {
      "source": "LINE TODAY",
      "date": "2026-12-25",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53LXQ0dHJJNW85M3hwV3J4S3htMW9TYVE0Vzl6WXRmQnlLaFBFQlVHbGtnbnpxRHhPNDhFcGF5YnVDMkVBa0dEa19BZ2gyRTlHZlVZRnBR?oc=5",
      "th": {
       "title": "“กัณฑรา” มอง SET ไซด์เวย์อัพ ลุ้น Santa Rally ปลายปี วางเป้า 70 แตะ 1,630 จุด ชู BBL-NSL | ข่าวหุ้นธุรกิจ",
-      "summary": ""
-     }
-    },
-    {
-     "source": "ข่าวหุ้นธุรกิจออนไลน์",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HS05MV3N2ZkpKNHJMRkEtOEVzbDZRbk9nSU1WVHRDc1FJZ2ZDeHRFT1ZYRkJEc3JPN2tnb0Q0Rk9RNU1fQjk2Vko3Yw?oc=5",
-     "th": {
-      "title": "ASPS คัด 2 ธีมลงทุนรับ Bond Yield ขาขึ้น-บาทอ่อน ชู BBL-CPF-AOT หุ้นเด่น",
       "summary": ""
      }
     }
@@ -208,20 +190,20 @@
    "sym": "BDMS",
    "items": [
     {
-     "source": "LINE TODAY",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91M0g4TFFNYy14ZXV3Z0JXUVpjNHhISmRRUThwM2dnV3hSNU5saXU2aWNaTEtDbzFKU1VpQmJvM2YwNGRIUW5aWlBYQUhuM2dIbVRYRGZn?oc=5",
+     "source": "ข่าวหุ้นธุรกิจออนไลน์",
+     "date": "2026-12-27",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlamlUYzNrSU96d29SMS05bzNTcWFXRzgyVUNRLUdVbXNUdGZNYkJmWE01ZUpsdENNN0tYb0tPUEc5V1JucXFMTzRUUQ?oc=5",
      "th": {
-      "title": "CGSI มอง SET เสี่ยงอ่อนตัว กรอบ 1,440-1,460 จุด ชู BDMS-CPALL หุ้นเด่น | ข่าวหุ้นธุรกิจ",
+      "title": "KSS มองบวกหุ้นโรงพยาบาล รับประกันสังคมยกระดับสิทธิปี 70 ชู BDMS-PR9-BCH เด่น",
       "summary": ""
      }
     },
     {
      "source": "LINE TODAY",
-     "date": "2026-12-23",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzcFFkVzJqTEotQWFhalJXT1hOODA1TGJnYk14Z2R1X1VFYlRCRTRxbWlWNlRxNU5fOWU0MXZoMHd4UjVmdWlkYm4xRVMtSG85VmQtRkdhM3NlajJVZmxXM1FYNGY?oc=5",
+     "date": "2026-12-24",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91M0g4TFFNYy14ZXV3Z0JXUVpjNHhISmRRUThwM2dnV3hSNU5saXU2aWNaTEtDbzFKU1VpQmJvM2YwNGRIUW5aWlBYQUhuM2dIbVRYRGZn?oc=5",
      "th": {
-      "title": "โพสต์ทั้งหมด | CGSI มอง SET เสี่ยงอ่อนตัว กรอบ 1,440-1,460 จุด ชู BDMS-CPALL หุ้นเด่น",
+      "title": "CGSI มอง SET เสี่ยงอ่อนตัว กรอบ 1,440-1,460 จุด ชู BDMS-CPALL หุ้นเด่น | ข่าวหุ้นธุรกิจ",
       "summary": ""
      }
     }
@@ -233,18 +215,18 @@
     {
      "source": "มิติหุ้น",
      "date": "2026-12-26",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81QWtyNUZvSXNMZU0xRWQ1ZVVYdHk0VWJqNE8tUXBJM1hhZEVWcHlVOTFNTG9RQ0lVczZyanB5dGpSMnZ1T1Fuc0Z3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pd21wYnpyZmVlaDRFM0FBN3JzbVAwRWlrS0FHNEM1QzQ4TGVOMmcwNm5BclN1UDN4TC1rcFZhQW8yWTYyMkVobUF3Wkx1T1JRLU96T3Jn?oc=5",
      "th": {
-      "title": "BEM รับอานิสงส์ “ตั๋วร่วมรถไฟฟ้า” ดันผู้โดยสาร แตะ6แสนคน/วัน - มิติหุ้น | ชี้ชัดทุกการลงทุน",
+      "title": "BTS-BEM เดิมพันครั้งใหญ่ รัฐรวมศูนย์รถไฟฟ้า ใครได้เปรียบ? - มิติหุ้น | ชี้ชัดทุกการลงทุน",
       "summary": ""
      }
     },
     {
      "source": "มิติหุ้น",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ORWxZQlVUVmNXNXFUVk9oOVpvdXpzUmNoci1xODF6bXo2Qm9mdDh5LVpHSmtObjByNEUtZ2lQaG15dVhMck1wYVZrVDJhMW1uUjdTeWhn?oc=5",
+     "date": "2026-12-26",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81QWtyNUZvSXNMZU0xRWQ1ZVVYdHk0VWJqNE8tUXBJM1hhZEVWcHlVOTFNTG9RQ0lVczZyanB5dGpSMnZ1T1Fuc0Z3?oc=5",
      "th": {
-      "title": "BEM มอบทุนการศึกษาแก่บุตรสมาชิก สพ.กทพ. ประจำปี 2569 - มิติหุ้น | ชี้ชัดทุกการลงทุน",
+      "title": "BEM รับอานิสงส์ “ตั๋วร่วมรถไฟฟ้า” ดันผู้โดยสาร แตะ6แสนคน/วัน - มิติหุ้น | ชี้ชัดทุกการลงทุน",
       "summary": ""
      }
     },
@@ -306,38 +288,6 @@
    ]
   },
   {
-   "sym": "BTS",
-   "items": [
-    {
-     "source": "LINE TODAY",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LNmd2a21COWVXdUt0a2k3YjBEb0Nja2I4X3dnZTRJQnpIODI3UGNPdjhJRkEzNTVoSFV2ejRHa2RYd3pYeGRWbUFKOFY0SHFBMmxhTm5R?oc=5",
-     "th": {
-      "title": "สรุป SET100 เช้านี้ BTS บวกสูงสุด 2.37% | ข่าวหุ้นธุรกิจ",
-      "summary": ""
-     }
-    },
-    {
-     "source": "ข่าวหุ้นธุรกิจออนไลน์",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkYnRLcTF5WEhxeXVwaEY1QWdqbXUzbkRUUWRRVEFzaWNGTi1BSFVaOWY3U1FLLUlwNkJ4SjRjVENFZFhxSXhhMQ?oc=5",
-     "th": {
-      "title": "BTS เปิดแคมเปญ “ฮีโร่ให้” ปี 4 รับบริจาคปฏิทินเก่า สร้างสื่อการเรียนรู้ผู้พิการทางสายตา",
-      "summary": ""
-     }
-    },
-    {
-     "source": "LINE TODAY",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wVlQ2Z1hZUXpiMHdMQkFLS1U3UG16dm1nQjZncDk3V3hzQWdWUHd0akxmbWFsMDZtYWd0WnZSX3I5cjh1M0NGbThTWV9yZlh2YXphd3Rn?oc=5",
-     "th": {
-      "title": "BTS เปิดเกมปลดล็อกการเติบโต ชูตั๋วร่วม-โรงแรมใหม่หนุนธุรกิจ | ข่าวหุ้นธุรกิจ",
-      "summary": ""
-     }
-    }
-   ]
-  },
-  {
    "sym": "CBG",
    "items": [
     {
@@ -356,7 +306,7 @@
    "items": [
     {
      "source": "LINE TODAY",
-     "date": "2026-12-25",
+     "date": "2026-12-27",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mQUlMcTg0d0gwNnN2WFdJdDdFYjlrQ09xRF85bE8zY0dsM3NFdkxVS0RocDhkR1dyLTFHRjVSWUUzTUVCaFdLTnFRenNrOW1GcFlHdFNB?oc=5",
      "th": {
       "title": "COM7 ฉลองยอดขายทะลุแสนล้านบาท ปักธง 4 กลุ่มธุรกิจใหม่ ต่อยอดเติบโตระยะยาว | ข่าวหุ้นธุรกิจ",
@@ -419,11 +369,20 @@
    "sym": "CPF",
    "items": [
     {
-     "source": "TrueID",
+     "source": "Thunhoon",
      "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ua2pMQ1VDWGc4OE9zZk13SVVraFNMSjlXRXMxNWhJak9jdk10c3FpSlRNM2RQQnFrUnFMNV9PUkJfYS1RWUJBanF1MjlKQ2R1aUNTckdB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qS2FkUlRxeGJxNXplOVhNSVJieUY2Wmp2eTctOHdKOGdzbVN2X1IwNXFWZXRjbHNKZnptcm1XeTE2aFBnaWdCS3JzTEJrMlU?oc=5",
      "th": {
       "title": "11 หุ้นเด่นรับ ส่งออก พ.ย. +29.7% สูงสุดในรอบกว่า 5 ปี NER, STA, TEGH, TFG, CPF, GFPT, BTG, ITC, AAI, SAUCE และ XO",
+      "summary": ""
+     }
+    },
+    {
+     "source": "THE BETTER",
+     "date": "2026-12-24",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TR2dsZ05XTmdxbS1DSVV6Nm9aRlFOVk5JWTFEcV9Uc2hxYjZEZ2Jqdzk4R3Jzd09PTExULXZaLVJNajJpVGVreElhS0ZIeks5RVNzQ2NhcFdnRHc1TkE?oc=5",
+     "th": {
+      "title": "“บล.เอเซีย พลัส” ชู 2 ธีมลงทุน รับ Bond Yield ขาขึ้น–บาทอ่อน แนะหุ้น BBL–CPF–AOT เด่น",
       "summary": ""
      }
     },
@@ -433,47 +392,6 @@
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HS05MV3N2ZkpKNHJMRkEtOEVzbDZRbk9nSU1WVHRDc1FJZ2ZDeHRFT1ZYRkJEc3JPN2tnb0Q0Rk9RNU1fQjk2Vko3Yw?oc=5",
      "th": {
       "title": "ASPS คัด 2 ธีมลงทุนรับ Bond Yield ขาขึ้น-บาทอ่อน ชู BBL-CPF-AOT หุ้นเด่น",
-      "summary": ""
-     }
-    },
-    {
-     "source": "Hoonsmart",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oR29MSXZnSndzZExiNGZTVlBOVTAtNXBwWmlpbHRXTVpsTkJYalJKTzNBTk1wZzNnQ0V0cUc3TGN3aWRhVFdyd1U5b29zdw?oc=5",
-     "th": {
-      "title": "เปิดโผหุ้นเด่นรับบาทอ่อน ชู BBL-CPF-AOT น่าสอย",
-      "summary": ""
-     }
-    }
-   ]
-  },
-  {
-   "sym": "CPN",
-   "items": [
-    {
-     "source": "Thunhoon",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzOUo5aWM3akdHeGVSNzNELXJBT2QxMkRfcjVRRm5qZDViWUtoNXN4dkpoUGtPUmpBMkptMFp4eVNxSnk3RnFIT0pseENWNzlp?oc=5",
-     "th": {
-      "title": "CPN–AOT–SCB ‘เคจีไอ’ แนะเก็งรับช้อปดีมีคืน สะสมหุ้นกำไรโต–ปันผลสูง 7.2%",
-      "summary": ""
-     }
-    },
-    {
-     "source": "ข่าวหุ้นธุรกิจออนไลน์",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50Wkduai1TdTJwNGNrcTNsdnBkWkpnWUUwcnltMmNPdjhBdklkdWJQZEZqTXpmb0dLTDNLS3A1X3IzYU41THYzVjdJSQ?oc=5",
-     "th": {
-      "title": "CGSI ชี้ SET แกว่งกรอบ 1,450-1,465 จุด หวั่นทรัมป์คุมส่งออกชิป ชู CPN-PTT",
-      "summary": ""
-     }
-    },
-    {
-     "source": "LINE TODAY",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tSFNnb0JNVWtJTHRBNUFPTlpfdWo4RklDMDhEY1NWY0ktSGoyMVlyOWtpWGNnN1N1dVUwZHJaanVGeGpQRXg4YmNidGRfVE0xRGFhbUt3?oc=5",
-     "th": {
-      "title": "“สุเชษฐ์” ลุ้น Window Dressing หนุน SET ทดสอบ 1,476 จุด ชู KKP-SPRC-CPN-AOT | ข่าวหุ้นธุรกิจ",
       "summary": ""
      }
     }
@@ -512,38 +430,6 @@
    ]
   },
   {
-   "sym": "DELTA",
-   "items": [
-    {
-     "source": "thansettakij",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRcnhPY2dNVnh5ajdTNjlhRnRhRmZNQVNKbXFVdmdXVGNva2dzMnVEZXdIZS01OXFsQTJJMjFlU1d1YTl5LWRjQXZpalZNZGU5ZGV6eEludDViZ2F3VkY0dHFtaXBzQQ?oc=5",
-     "th": {
-      "title": "หุ้นไทยปิดบวก 3.32 จุด ต่างชาติขาย 1,654 ล้าน DELTA พุ่ง 3.54%",
-      "summary": ""
-     }
-    },
-    {
-     "source": "LINE TODAY",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00Y2cxRmo0aThvZzVOOXhTSXVUdUdjYURWRWpZY2JtUWlEV1dVcGRFX0tsR2JRai1YS1JjTFpMbDR4SC1XZWNjOVpkaVQ3Q21oY291a1hB?oc=5",
-     "th": {
-      "title": "สรุป SET100 เช้านี้ DELTA บวกสูงสุด 3.54% | ข่าวหุ้นธุรกิจ",
-      "summary": ""
-     }
-    },
-    {
-     "source": "ข่าวหุ้นธุรกิจออนไลน์",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wQ0pfVGhDQ0J6LVpleU9OemFkM01oTDN6X3RJcDVOVFJKcFVOb3M3WTFySkNaNGhyVWg1VWhyN2k4clJHUEZfS2xQM1J3dnM?oc=5",
-     "th": {
-      "title": "สรุป SET100 เช้านี้ DELTA บวกสูงสุด 3.54%",
-      "summary": ""
-     }
-    }
-   ]
-  },
-  {
    "sym": "EGCO",
    "items": [
     {
@@ -576,46 +462,14 @@
    ]
   },
   {
-   "sym": "GPSC",
-   "items": [
-    {
-     "source": "สำนักข่าวอินโฟเควสท์",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6MndLaFdXUzFENjdFeGtvUWFpSWFxZEtVaFlsMHVyRWRZenZ4TTk5TnVUWG42TGIyLXdtQW8xUkxyMlRnSHlXUDZqTUlvSEp5?oc=5",
-     "th": {
-      "title": "HILITE: โบรกฯ มองลบเล็กน้อยกลุ่มโรงไฟฟ้า กพช.สั่งทบทวนสูตรค่าไฟภาคอุตสาหกรรม แต่ยังเชียร์ BGRIM-GPSC",
-      "summary": ""
-     }
-    },
-    {
-     "source": "มิติหุ้น",
-     "date": "2026-12-23",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42YjQ3LUlIRTNlckNhek9xVnB5b1RILUJQdXdDYXBOVW5rM3dZeDd1aFl2enZuUDUwYkp6cHNmQUJyZWtDX2c1aFBYMnM3b0VLRzQ0bVRR?oc=5",
-     "th": {
-      "title": "GPSC donates computer equipment in support of the “Computers for Thai Children, Caring for Financial Literacy” Project, expanding learning opportunities for remote areas - มิติหุ้น | ชี้ชัดทุกการลงทุน",
-      "summary": ""
-     }
-    },
-    {
-     "source": "Share2Trade",
-     "date": "2026-12-23",
-     "url": "https://news.google.com/rss/articles/CBMitAtBVV95cUxObUVHaDNqT2ZfR2tleFFpZ3ZXMVBSR1RPR1ZFM195OEZ2YjI4Uy1QYXQ3M1gyRW9fWUJFdGUzbnZjZnhFSVRaeTFSc3BfRktWU3BxOHBQYnBjT2lQQjJUWXZ2ZlFhVnp4Y3dXR1pJUUY2Qzlvb2s5TWhYTms3N2o5a3Ywcl9SRzFVaHRmRUZHSFRnamJlajNlc0dTNjVqcmVRWG50Mkx1UWRjM1Y4OGQwaTdVT2laVHhnXzVrVXhuQ0NYRnd1NENNb2VlVnJvRGVCVEZUeUhjTUoxMjVOMENuNFdRY3laSXhnLUlEXzVBMVFRM0JnbU1OYzRqaDdUYVJXQ2htWmh4eUdzWHF4NW5mRTlaYTBTZ19UWFhpdnhZZEVoTXhGdF8yUnhxQ1hlYm1oRGZ6Y2JqS01EMUl3dlh2ZGk3QVBhSW1YTmxJbmlmOHlXdngtVGt5WUlCaDNIVkZISXdrWVZpZk92MTFHclBUUjVncmZqckxULVZHM0ZpQjlSTWZFcVRhZjVkY2l1QTlCM21EN3V1dERTeFFrbHphSGVkNVBVdkdDNlJWY1FNdEFObXFXbktaM0lPRWlScHJ2M3dXOUdwNWRKUHViRy1fc0ZFYnN5cHZjX3hsa0ZkWUZ3VXhlZFBZdnpPREJubGMyUFh3SEktZWNEanZTRlBBZm81UkpXRmhFZVhSazJKdnhLSkRXQWZkdXY3UXN2aUJzWmJxblowcTJ5MWdaaEJCakVTTklKRzlQQm9lZmo4R3ZNLU5iczZvX0ZSQ2g1ZEpZOHdtWkRZRDd3SXJFT0dOSnJ3TnNsckg4V3Fra1AwM3Q3OHNoZjZYSnNOVXZOZXRlUmVkeTJuT2pLYXpEZThibVR5bHRRV0ROV2pZS1RPR3l6aVA1enBfY191UXN3bXpYTzgyVV9ucDQwbmZZaUl2NXNWcWZMYUt6eXZmSEY5Q3NMRHNBWnlzWGRMTWFpVXNDMDhubV9yV1lrOWR0V1cyMldGcXpndHJEUElhbkFsbk1oNGlFVDNSUUtlbjQwUk9lTDFNdDd2anRLanhOcFlZbWJyOVhYd0hrTEEwVEhOVUp3d3JaM1NoU3pvYUhkaXlNYVREM3pPOWRkdzY2UnhWYWJ0UEpBdjhWR1BVcDZadVp5R2hWb0lyVmtJSmp2Z3BjMG5RRnFheEZOcEI2Y3psbVJFb0RBa0RuN3VSUTdyQ3VMYWFUSjQtZVBKOXdHTmYxRWpETGI1bVRIRXA2bzlfc3ByeUExZUZjUENSM1BLc3pYWlFUbWpObWlTemNsUm1PTjVJZndyMUJqanBsMm84MjNjeEdaT0I3S2RuNGZCTlRtVkxGRDExQ0xoNEJ0eENFSnJjVGo2d1RoNmxjMjVrdW84ZGlGZzJTSTdkRjZYQkw4NmlqaUw3UVZNaGJQRmJVYURUbTM1NkpieUFKX1Y4QkNGZGpfcktDZnFxeDV4bFBjTkpOeEp2dUFpMzBJRFhLd2E1b1VzQWRveTZzY3JmRUJ4Z1pKVkRMelZmVFFoSGUybVN4eEVOeXlBZVphMy1GZVhXMktVMnVOR2o5NFlzbk1UTklfUlFxVmpxbldndnBKOXdYMHduZVFlWnhtNHIxMGI1c01aODd1NDY1LV80NngxS2ZwMFI1T2Vya2JHZmJkMVlTTWZBMEJicURjUEl3MTgwcjA1ZXQ0WlBXajNKTlY1d0RXb1R6R2QwQXNtR2RNNll5RVA4ci1pakNmSVZlOVVwVDZCZVZtbGdGNWt2MjM5eF9xQkNxeENqVThySGZqTllfUHVYVzVoMTBlYXN2T3FwZ0xhQWEyZVZSWFNoTDhWWjBlUXN3NWhzRVBuWDZTaGxab0JCWmhJZ0Zybk90UkxZR2swTm9QYkFzcGs2R0YyN1ZWMk96a3FQWUdXY3VEQW5LdWdHeW9sSDlhQktpYkQ2Wg?oc=5",
-     "th": {
-      "title": "GPSC มอบอุปกรณ์คอมพิวเตอร์ สนับสนุนโครงการ “คอมพิวเตอร์เพื่อเด็กไทย ใส่ใจเรื่องการเงิน” ขยายโอกาสการเรียนรู้สู่พื้นที่ห่างไกล",
-      "summary": ""
-     }
-    }
-   ]
-  },
-  {
    "sym": "HMPRO",
    "items": [
     {
-     "source": "LINE TODAY",
+     "source": "ข่าวหุ้นธุรกิจออนไลน์",
      "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnelpYWUpTQnQ1WXBlQi1EcFRmS3lpNlhKV1hEMnhzNGV3elZWWGdQVy13NzNLR2c1WVBKRUdYQktBbXRXb052NVZVcHIwR0VLaWZHblFn?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BSE5zVDRLeFRXX1c3VHc1VDNBVmRGVGRhYi1LWVFPNWJhVWVKTXhRNzJDeFNuTzVPMEtqOVNRV01lSnFwVTBNX3VIbw?oc=5",
      "th": {
-      "title": "ลุ้นฟื้น “ช้อปดีมีคืน” ปี 70 โบรกมองบวกชู CRC-HMPRO-ILM รับอานิสงส์ | ข่าวหุ้นธุรกิจ",
+      "title": "ลุ้นฟื้น “ช้อปดีมีคืน” ปี 70 โบรกมองบวกชู CRC-HMPRO-ILM รับอานิสงส์",
       "summary": ""
      }
     },
@@ -645,6 +499,15 @@
     {
      "source": "LINE TODAY",
      "date": "2026-12-25",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10WElNMjBncFNrdDdGalozeXltakJCUGxSbTRzczI1bGRrRjl4Zl85N2E4ay0xMFQ1LWl2YVJDYV8xRVRRaHFSN2g2YjZ4NWJWbzU5MnVwZEhqMDRTTEwya21PWlo?oc=5",
+     "th": {
+      "title": "โพสต์ทั้งหมด | IVL ลุ้นปิดดีลควบรวม “Indovida-EPL” ไตรมาส 1/70 หนุนกำไรโต 35% โบรกชูเป้า 28 บาท",
+      "summary": ""
+     }
+    },
+    {
+     "source": "LINE TODAY",
+     "date": "2026-12-25",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGWjhrcmhCTlA1ZU15dHlWbDJqbnoxYmNMTGxBMkF3dEhXU2tCcXpsZnRnZTBsTGE5TmdHMVVWZXpNMXlJaGJ5TXRKU3JCV0h6UXEycGdB?oc=5",
      "th": {
       "title": "IVL ลุ้นปิดดีลควบรวม “Indovida-EPL” ไตรมาส 1/70 หนุนกำไรโต 35% โบรกชูเป้า 28 บาท | ข่าวหุ้นธุรกิจ",
@@ -657,15 +520,6 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91aThXRjduWHhOWmtTMUkzTzZjdUR6M2xHenhsWE42WVhBQ1pKd1VRNDRMLVFxY3prLXFMbTlObVdpQkJhTDJmcXRqajZQTUJMMEx3RWpn?oc=5",
      "th": {
       "title": "IVL ควบรวม Indovida-EPL ปิดดีล Q1/70 ดัน Synergy 1.6 พันล้าน",
-      "summary": ""
-     }
-    },
-    {
-     "source": "LINE TODAY",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JalgzZ0ZkZU9ERHRRVW9ub0hFRTlUMHhhT29oQklPcEtkckZfcXU5MXlQRWdncWRWVzBGZV9IRWJtemROZ1c5LW8wMXJIZEJpbnNEc09R?oc=5",
-     "th": {
-      "title": "สรุปกระดานรายใหญ่วันนี้ IVL มูลค่าสูงสุด 138.23 ล้านบาท | ข่าวหุ้นธุรกิจ",
       "summary": ""
      }
     }
@@ -716,20 +570,20 @@
      }
     },
     {
-     "source": "Thunhoon",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4R18yOGhtXy04eFdFdEw0ZW04eDNyenc3amhpVDFTU2NXSDVoTkhqR0ozcXlwZnZEVGhxcFZZcmVEM0ViQnE0Y0ljQ1N5ZW84TnJPOXVoMW1zN3c?oc=5",
+     "source": "ข่าวหุ้นธุรกิจออนไลน์",
+     "date": "2026-12-24",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vMXJOLW1ic2tlVGZFM2doQ0hOVl8wbkFReXItZDVZUTk0TUdNZElXNWhfQ0ZrQVRmMTBQMm5vUnd1Nll5WWRTQTFPdw?oc=5",
      "th": {
-      "title": "กรุงศรี แนะนำ 3 หุ้นเด่นวันนี้ KCE-CPAXT-BCH",
+      "title": "“กรภัทร” ชี้ SET แกว่งขึ้น รับหุ้นชิปฟื้น-สหรัฐฯ จีนยืดพักรบการค้า ชู DELTA-KCE-THAI",
       "summary": ""
      }
     },
     {
      "source": "ข่าวหุ้นธุรกิจออนไลน์",
      "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vMXJOLW1ic2tlVGZFM2doQ0hOVl8wbkFReXItZDVZUTk0TUdNZElXNWhfQ0ZrQVRmMTBQMm5vUnd1Nll5WWRTQTFPdw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DNTZMQi1yZWNHRVY3NjhvMjkxNnktT19XYW9FNGY5NXNWdi10WDZ6QzFfa1hNN1pYejlxZUE3NHl2R2oxQUdJX0VFOA?oc=5",
      "th": {
-      "title": "“กรภัทร” ชี้ SET แกว่งขึ้น รับหุ้นชิปฟื้น-สหรัฐฯ จีนยืดพักรบการค้า ชู DELTA-KCE-THAI",
+      "title": "KKPS มองไทยรับคลื่นลงทุนรอบใหม่ ชู 3 อุตสาหกรรมดาวเด่น หนุน KCE-WHA",
       "summary": ""
      }
     }
@@ -768,6 +622,20 @@
    ]
   },
   {
+   "sym": "KTC",
+   "items": [
+    {
+     "source": "ข่าวหุ้นธุรกิจออนไลน์",
+     "date": "2026-12-26",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tYjZkdGtQZm03bFpyV0lfR1B5NFpQWFpWNDhfUnZxeHU0REhhbmNwbHdrb0xqM0o4a3owWjZFc1IwbnVWcFFQUQ?oc=5",
+     "th": {
+      "title": "KTC เปิดแนวคิดรับปี 70 ชู “ต้นทุนของการไม่ใช้เงิน” วางแผนการเงิน 4 มิติ",
+      "summary": ""
+     }
+    }
+   ]
+  },
+  {
    "sym": "LH",
    "items": [
     {
@@ -789,25 +657,11 @@
      }
     },
     {
-     "source": "Thunhoon",
-     "date": "2026-12-23",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43QjRidDctdUlVZ3hmRm41aS1LTHRacklpNy1saWdoSy1kZUNHcWZmMzB2WE41bW5ieWhpdVRUZVFhaHV1dERlUXItUm5OMllt?oc=5",
+     "source": "LINE TODAY",
+     "date": "2026-12-24",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VVHRrZ05MMXRTNEZnSUc2OTVBbldUYTZEOFFpSFF1c0UxdEpoUk1OQnFHSnExTWJlbWJ0RUtyYkltM00xNWZwclFSZzhYTkJ5MVVpcUhFcVh2MTBQYVhLVFFkd3Q?oc=5",
      "th": {
-      "title": "TRUE–KTB–LH หุ้นปันผลเด่น KGI แนะสะสม ชูยิลด์สูงสุด 8.1%",
-      "summary": ""
-     }
-    }
-   ]
-  },
-  {
-   "sym": "OR",
-   "items": [
-    {
-     "source": "efin.finance",
-     "date": "2026-12-23",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNODdBN2pHdUJJNGlORGZSUkQ3a3B0SXR5UDF5bnZJYUpCdV9sb2duUm1rb2NFNWJ1TVhJdzZPbHVxLV9WRlhLN2NCaHhBTWRyd3l4a2xZakliby1UT0NlNmFSRkxFLTJiOW5IZWhnMmN4TkFXUzZnSEhpeFoyc0FISXVTdFpwM3FveHJuUzF3cw?oc=5",
-     "th": {
-      "title": "OR บจ.หนึ่งเดียว ที่ได้ ‘FTSE Russell ESG Scores’ เต็ม 5 คะแนน",
+      "title": "โพสต์ทั้งหมด | AOT–SCB–LH เคจีไอชี้ลุ้นรีบาวด์ กำไรหนุนแนะสะสมรับปันผล ยิลด์สูงสุด 8.2%",
       "summary": ""
      }
     }
@@ -833,15 +687,6 @@
       "title": "OSP ยกระดับคะแนน ESG จาก FTSE Russell สู่ 4.9 และ S&P Global สู่ 87",
       "summary": ""
      }
-    },
-    {
-     "source": "ข่าวหุ้นธุรกิจออนไลน์",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aU3Q4cDNtWmh6cWJ3NDhDTmxqVlJYMTVxYlFZRU5UdVRxTzRIS2VfODVkMXFxcFh2dFlvRkJXWkx6aTBHV2NqSQ?oc=5",
-     "th": {
-      "title": "OSP ตอกย้ำองค์กรยั่งยืน รับคะแนน FTSE Russell ESG 4.9 เต็ม 5 พร้อมกวาดกว่า 40 รางวัล",
-      "summary": ""
-     }
     }
    ]
   },
@@ -856,24 +701,6 @@
       "title": "CGSI ชี้ SET แกว่งกรอบ 1,450-1,465 จุด หวั่นทรัมป์คุมส่งออกชิป ชู CPN-PTT",
       "summary": ""
      }
-    },
-    {
-     "source": "LINE TODAY",
-     "date": "2026-12-23",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uOGNTT2ZMOU9hN3Zvc2JCZkJpZjFDOTh0bGN4MEQxMXRuLWtqRE5HVHNqbHFLcUN2bnFsbjhQQ1JrMHpNSVdNZFljNmNObnJEQ0ItaDBR?oc=5",
-     "th": {
-      "title": "PTT ควัก 4 พันล้านบาทผ่าน กฟผ. พยุงค่าไฟ ม.ค.-เม.ย.70 ลดภาระประชาชน | ข่าวหุ้นธุรกิจ",
-      "summary": ""
-     }
-    },
-    {
-     "source": "มิติหุ้น",
-     "date": "2026-12-23",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PaHdjaVlPNEJ2OVd2eXNaRFp2bkNPSzRJMlhCdEF5NUpUMkxTSkZ2cTlZeHpfdDg2NFRoSW10Y2hkcFdqeUh6akJVMVZ1RWx5dFdpSTh3?oc=5",
-     "th": {
-      "title": "PTT อัด 4,000 ลบ. ช่วยลดภาระค่าไฟ ผ่าน กฟผ. งวด ม.ค.-เม.ย. 70 - มิติหุ้น | ชี้ชัดทุกการลงทุน",
-      "summary": ""
-     }
     }
    ]
   },
@@ -882,28 +709,28 @@
    "items": [
     {
      "source": "LINE TODAY",
-     "date": "2026-12-26",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UR1p2N3kzR01TMjhabW90ZGl4TWpHTVVJcWhGX2dGUDV1bXlqTDVxY25jeVJmZldnSnEtdzFVUWhWQjJjRnJLRDQxTWZJTzBvenNka21R?oc=5",
+     "date": "2026-12-25",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzX0wyeVRhNVh0OUFjSG5Ock5memR0dlZqVkZUR0FQQm42QnNGR3RiMUJ3MWtBbnBnUkc4QllMeWlkU3RFVmpBRkkzVTc2YmRMMVRIRUh3?oc=5",
      "th": {
-      "title": "สรุปกระดานรายใหญ่เช้านี้ PTTEP มูลค่าสูงสุด 89.97 ล้านบาท | ข่าวหุ้นธุรกิจ",
+      "title": "ASPS แนะพักลงทุน “หุ้นชิป” ชู SAPPE–PTTEP–PSL เด่นรับบาทอ่อน-น้ำมันฟื้น | ข่าวหุ้นธุรกิจ",
       "summary": ""
      }
     },
     {
-     "source": "ข่าวหุ้นธุรกิจออนไลน์",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95eFNNT3pkNkV5RUpMdVotTE8waGM4V05oSTh5bklPb0tEdzhqTmtyaFhrVDdGajc0b05xc1Fqa3JrWUJ4d0tYMFRaREhTZUk?oc=5",
+     "source": "มิติหุ้น",
+     "date": "2026-12-25",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yMjVocVJWc0UzRUhIem54M0pMMHFNZ1JkYUdYbkc3bWZwMENhMjk1aGxZc2I2dGVUNUhkMHJYazRfR01Ba2dCeHdZTmp6Z0laMndUTHlB?oc=5",
      "th": {
-      "title": "สรุปกระดานรายใหญ่เช้านี้ PTTEP มูลค่าสูงสุด 89.97 ล้านบาท",
+      "title": "PTTEP wins two investor relations accolades at “IR Impact Awards – South East Asia 2026” - มิติหุ้น | ชี้ชัดทุกการลงทุน",
       "summary": ""
      }
     },
     {
-     "source": "RYT9",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBHV28wOVlpelZhYzhqUTFQTWF0UDVUUkZGMjlGNURyOEVWaEd0WUltVFhOcHE5SXc3NC1zU2VzM1U1R3cxUlBMMmp3?oc=5",
+     "source": "มิติหุ้น",
+     "date": "2026-12-25",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJNXlnR0x1RkNYR1BDendrcVVUMlZ0MXNLY1Q2bjFlR2xrMjBPR2NSeUpqYU41YTh6R0cxUC1HX0tqbUpVRlRlYjFYcEtaV3RwaGZMVnF3?oc=5",
      "th": {
-      "title": "BIG LOT เช้านี้ PTTEP มูลค่าสูงสุด 89.97 ลบ.ราคาเฉลี่ย 142 บ./หุ้น",
+      "title": "PTTEP คว้า 2 รางวัลด้านนักลงทุนสัมพันธ์จากเวที “IR Impact Awards – South East Asia 2026” - มิติหุ้น | ชี้ชัดทุกการลงทุน",
       "summary": ""
      }
     }
@@ -913,24 +740,6 @@
    "sym": "RATCH",
    "items": [
     {
-     "source": "Thunhoon",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VeVRMTXlmbVhDUElZTTE4aEQwVndDWUVseGZ3OHd2b3JrN0Zid2RaYXR4eE9uTjYwRG90Q3JkQUJfN2lMSFhFN2IwMVNaekpTVG14OFlORDl1UlA2dUNla3NtZ00wUzdfamhhY2pnZkZfQQ?oc=5",
-     "th": {
-      "title": "RATCH เผย COD โรงไฟฟ้าพลังน้ำที่เวียดนาม มีสัญญาซื้อขาย 20 ปี",
-      "summary": ""
-     }
-    },
-    {
-     "source": "มิติหุ้น",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RVFJoRlNKT1RvUkVwbEN1R28xVkNkbTVXVE9kOEVWX3d6SnNsWkxFSlU4TmdocnhPT1BkZ1BLdS1mVEZLWlp3eXNjT0NfbGxZMjJrRnhR?oc=5",
-     "th": {
-      "title": "RATCH COD โรงไฟฟ้าพลังน้ำในเวียดนาม กำลังผลิต 12 MW สัญญา 20 ปี - มิติหุ้น | ชี้ชัดทุกการลงทุน",
-      "summary": ""
-     }
-    },
-    {
      "source": "RYT9",
      "date": "2026-12-24",
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FVkxHSk9MamRVNTZGUTRhc0tHeWJkLTdROW0xOE1jSEkwUm16ZVM3VFhvSzVGek5xeUlQMXBJeFA3Yk0tYmdSWGlR?oc=5",
@@ -938,32 +747,27 @@
       "title": "RATCH กดปุ่ม COD โรงไฟฟ้าพลังน้ำ Song Giang 1 ในเวียดนาม กำลังผลิต 12 MW",
       "summary": ""
      }
-    }
-   ]
-  },
-  {
-   "sym": "SAWAD",
-   "items": [
+    },
     {
-     "source": "LINE TODAY",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwdjNPY1V1bUl4M1BGRV9Zc1BYMm9nTXBRX3k1UjBlVS0za1lwNHZEUzloLU91ejRhZXBmdld0YVBqdjNycWR1Ql9RZ1Q0Rk84eGhYMXBR?oc=5",
+     "source": "ข่าวหุ้นธุรกิจออนไลน์",
+     "date": "2026-12-24",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZMF83MU5XOHFKaDFWSXNqbGxxWTdNNEhGd2I2QTd3ekZDSjN3enlsai1kWHJQaElnTzJYRUJKUmxhWUJTVVR5NG45WQ?oc=5",
      "th": {
-      "title": "SAWAD คว้า ESG Score 4.0 จากเต็ม 5.0 จาก FTSE Russell | ข่าวหุ้นธุรกิจ",
+      "title": "RATCH ลุย COD โรงไฟฟ้าพลังน้ำ 12 MW “เวียดนาม” สัญญา 20 ปี",
       "summary": ""
      }
     }
    ]
   },
   {
-   "sym": "TIDLOR",
+   "sym": "SCBX",
    "items": [
     {
-     "source": "Thunhoon",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISXg4eE9ZN0RKYk1xeHpYSjA1enZoMnNuSkVqc20wck5GbS1EY1dTaE5FVGtWMmhFQ1N1LXpsMzIwelJUMmVzNy11MFcyenYtcndUNw?oc=5",
+     "source": "Head Topics",
+     "date": "2026-12-26",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vaU12RkFmWFFNeXZPVWJaR2R5NHpVYVpqczc1al9qZlFoMTRXZFlULV9JV2Z2Zm1CakgzbGFMcjJVQjdCSlJEbXNBTEhlcUFwMVRZeGtQY1ozMU1Ia1NJTnV0X3R2cUNWWVdZ?oc=5",
      "th": {
-      "title": "เคาะไป คุยไป : เคาะ TIDLOR",
+      "title": "SCBX เลือก ดร.อารักษ์ สุธีวงศ์เป็นว่าที่ซีอีโอตั้งแต่มิถุนายน 2568 พร้อมวาง แบงก์เอกซ์",
       "summary": ""
      }
     }
@@ -973,17 +777,8 @@
    "sym": "TOP",
    "items": [
     {
-     "source": "Investing.com",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aV3ZWaTB6MVFNLXNKQ3R5X2xEQzBTR19Fd2NwR09BSWw0dk5aSDN6YjdmQjBDa1VOWGxMWjVTOVZQYlc0VE9kRWRJeHhad09VMkxGMHVwSXI2TjRmWm9qNjVHUkVfQlg1bjg1c3d4b0VDcERo?oc=5",
-     "th": {
-      "title": "มูลค่ายุติธรรมของ InvestingPro จับสัญญาณหุ้น TOP ร่วง 56% ล่วงหน้าหนึ่งเดือน โดย Investing.com",
-      "summary": ""
-     }
-    },
-    {
      "source": "LINE TODAY",
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5UVBMSWVjUElKLW1Oci1qaWFhTy1WR0pvSWlpdHR1X1lZTERBQ29ORHRBczQxUk9XNXBMWWk0d3JBQm9GMllsNVpMM0ZaNUE1alZWTS1n?oc=5",
      "th": {
       "title": "GCAP คว้า ESG Score ปี 69 ติดกลุ่ม Top 17% ธุรกิจบริการการเงิน | ข่าวหุ้นธุรกิจ",
@@ -991,11 +786,20 @@
      }
     },
     {
-     "source": "efin.finance",
+     "source": "สำนักข่าวบางกอกทูเดย์",
      "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qSlQ5ZWlXV1BYZnFPQVp0YkdWclJGVXJucXVYYllqZF9LYWl0U05IY2ZueHRreGNkT0ZYcEk0cF9zb1RmUHkwX0tSLVdkSnNsZlUwT0ZfdzdBTnYtNm10UFFB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNZ3ZpQlFmd2lzd2pyeE9YdG1HVnJXYXUzRGxpOHBLZW1fYmdZdWNNQ0tfcm1xU0dYbVYyMlBSd2twY3lJX1FpZEpOa3VIWjdqTnEycXNfeF9pTGRocFVsVG5Fem85bTdEaVY0YzZua0V4RkNIaTdMN0FlMmdYbllEajNQaDFvWHZBNksxamo0WWlxZi1qM3dIdldta0tZT3RyRXFGb2NnbktMc1dpM1Fqcnh5V2JJeENXalhNQ0NpNGVJYnY2Q2FGRTZRZzBmaXFsS0luWUQ4VS1jVExmWVkydHU3bzdOR3N6VkRBaXVYZUFmT0tDOFRfUzVzeUNya1dNS2Rpa2JtWXREX0wxRzlOU3FaZi13VkhfdXl1dUM4Ti1hdEx0QmlHWTJfVkRvaDI0V3JzNVFSQm81UUFXcHUzNA?oc=5",
      "th": {
-      "title": "EA ปลื้มคว้าคะแนน FTSE Russell ที่ 4.6 - แย้มติด Top 2% กลุ่มสาธารณูปโภค",
+      "title": "'MEDEZ'E ผงาด ESG ระดับสากล ติด Top 15% กลุ่ม Healthcare จาก FTSE Russell คว้าธรรมาภิบาลเต็ม 5 คะแนน เหนือค่าเฉลี่ยอุตสาหกรรมทุกมิติ",
+      "summary": ""
+     }
+    },
+    {
+     "source": "Share2Trade",
+     "date": "2026-12-25",
+     "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxNdU5PREZTa0dlZVhmWkZYQTdZZV9xNTZlUGFpdkZIUWE3Q0VrWlZFY2lDQk1MRS1ZdkcxS2lMX3ZFY2JDckR6RG0tRVhGNHMyU3B1OGJEa1RCemlwUHp1OFYtaVRpd3Z2SWVwMWVxRHNGbXl5ZlgyRjVobmcyZVFqUWN4Zk9VcnJpS0YyNGhFeHkta2RRNF9TS0hPSlNVOFNGS0JTQTlhd1NDRlI5Y3ZYS0FLSDBERDROQjQ0NF9oZjJMNGM2Nm0yaWIwamRBeGpiUndsckJ3aUlSUjJLeUd3NFRDSXdCQThTeUFYdGMyZGRIb25DaE5PT2tXU2ZGbkNkQnFFZG15eXhQanBEdHdUTWp3d01VeVZGOU9PTlVWNlRNOHZhY250aFpiVV82Zy1yOWFMVjg5amFBUUZSV1JfTWdsa05NYUg5YndtaF9mcEFFSWtuUWY0WnRVQ2M5LXgwUGJ2VnY5cEZaZWNfa2NRSEFJWko1bFE5MWxMcTJGSnhTdzRHTUN1ZEFNYThtaV9wR2Jnb3l5WDJOd2x3d1NGbDhUWWJxYXVMeERTNnFqbWY3ZUNfM3pLQkZnMGRZQVprRmtZQ0k0cGhEc0dlaHBVZ0xGdXg0RGN3OXpTUTgzZEkzbExkZlpjd2tfeFJMZWpjRDBLZ1RpaUs2T2lxZTVuNkRDYVlrSWxkUW1YMHc2S3luNkY5MHJZM2R1QWppb25uSEdsLTZ6ZTZHcmlERkdLYUdMaV9jcjg4UkRYWXJ5QVNDamE2WUM5WXJKYUdHYXdNLWtQZW0tdDZBUE80QjFqQTJoamdqU3NMX3pMV3NGQ3BBYjZrUy1laERKYmVCYnlHWVoxQmE4dzZac1N0WURYTklhSzlBSE0?oc=5",
+     "th": {
+      "title": "BCP สะดุด! ผลิตดีเซลหด TOP-SPRC มีลุ้นโกยแรง หนุนกำไรปี 70 อีก 1 พันลบ.",
       "summary": ""
      }
     }
@@ -1005,11 +809,20 @@
    "sym": "TRUE",
    "items": [
     {
-     "source": "ข่าวหุ้นธุรกิจออนไลน์",
+     "source": "LINE TODAY",
      "date": "2026-12-26",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBTUxPNUdPQlpsQk5VUTRxSnZnRWZkWUxCRWtnT0hrQm56R3RVOEQ5ZnFoZzFJZmdUSWdsSGVOUGRHNzV2b1VXZlEwcw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEX2lzRVZWSmQxRTZ5Qk45VmFqRGRqN2p5VVVFRFFmejJZMzVmVTNEZDh2Z1hndllZakM5YTZDcVhhcmI1Q2doU1d0aElic1F0NDV0NlBkeUNrRl81Rl84cjFwZkg?oc=5",
      "th": {
-      "title": "เปิดเกมหุ้นสื่อสารปี 70 เข้าสู่ยุคโกยเงินสด-ปันผลสูง โบรกชู TRUE-ADVANC",
+      "title": "โพสต์ทั้งหมด | เปิดเกมหุ้นสื่อสารปี 70 เข้าสู่ยุคโกยเงินสด-ปันผลสูง โบรกชู TRUE-ADVANC",
+      "summary": ""
+     }
+    },
+    {
+     "source": "LINE TODAY",
+     "date": "2026-12-26",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tbUxpU0MzOGdfeE5FbVV1YXBtUGFzUGdGeng1UnN5aFlEVzRmOHE4by1TTEFUOFNrdGp6UDcwc3JjaHJ4TDZFMUVEbkFoV2xOR0tEb1dB?oc=5",
+     "th": {
+      "title": "เปิดเกมหุ้นสื่อสารปี 70 เข้าสู่ยุคโกยเงินสด-ปันผลสูง โบรกชู TRUE-ADVANC | ข่าวหุ้นธุรกิจ",
       "summary": ""
      }
     },
@@ -1021,15 +834,6 @@
       "title": "TRUE Reinforces 5G for New Year 2027, - มิติหุ้น | ชี้ชัดทุกการลงทุน",
       "summary": ""
      }
-    },
-    {
-     "source": "มิติหุ้น",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5SlQwejUwSnJ4WjJTTGpIWVRuR0JPS25fcEZleXpvWFlCOGNydTkwY0pjM1JwNGtISGhkdDBXSTVlWTFmOGgyczd1RXR3eGNRazJjOG1n?oc=5",
-     "th": {
-      "title": "TRUE เตรียมพร้อมโครงข่าย 5G รับปีใหม่ 2570 - มิติหุ้น | ชี้ชัดทุกการลงทุน",
-      "summary": ""
-     }
     }
    ]
   },
@@ -1038,10 +842,10 @@
    "items": [
     {
      "source": "LINE TODAY",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KOE1vemNTVjVqT1E1emlDMGZsRUtzX3BNT1EtTXZkdERuU0x5Y2NQajZBSHFMeGNZSEd3Ri03UzBBT0lYVktRSTFiRzMwcUVEWm4zOFln?oc=5",
+     "date": "2026-12-26",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMMXBjSExLTWtQb2pDNEhleVBQQ01sb1BTWWNBeTZtVktKeFVnMTVVR3NpM1lsZ284M1JQWUYtYTlKQkg1cW94MS1UeHpQQXMxTUtnbzZB?oc=5",
      "th": {
-      "title": "TTB หนุนสินเชื่อสีเขียว 2.3 พันล้าน ดันกลุ่ม AIRA บุกธุรกิจโรงแรมสีลม | ข่าวหุ้นธุรกิจ",
+      "title": "TTB สำรองเงินสด 8.5 พันล้าน รองรับเทศกาลปีใหม่ 70 | ข่าวหุ้นธุรกิจ",
       "summary": ""
      }
     },
@@ -1092,11 +896,11 @@
      }
     },
     {
-     "source": "ข่าวหุ้นธุรกิจออนไลน์",
+     "source": "มิติหุ้น",
      "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44aFpGQ3ZiUVlISlo0MC16eUc4X0NXOEkwMnJPcXQ2Y1JEcWhRLTE5N2l5S09Xb0Rmd1liTlgta3U1d1VKN0FvUnA4Zw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WYURYck81YWRieTY4bVpiclhadkNoemNONWEybm85VU92MzFaaDk4Vkh4UlNuZzJMNVdkUG9sRWcwZDBzTGdhTElQYTh6cjNaUmRTUlRB?oc=5",
      "th": {
-      "title": "WHA ชู 5 กลุ่มธุรกิจแกร่ง หนุนเติบโตยั่งยืน คว้าเครดิต A- ตอกย้ำศักยภาพระดับภูมิภาค",
+      "title": "WHA Group ขับเคลื่อน 5 กลุ่มธุรกิจชูวินัยทางการเงินและ ESG สร้างมาตรฐานแกร่งจากไทยสู่เวทีโลก - มิติหุ้น | ชี้ชัดทุกการลงทุน",
       "summary": ""
      }
     },
